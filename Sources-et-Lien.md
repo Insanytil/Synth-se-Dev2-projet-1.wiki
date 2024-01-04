@@ -1,5 +1,6 @@
 # Sources et Lien
 
+
 ## La synthèse a été réalisée à l'aide des différentes sources : 
 
 
@@ -13,4 +14,6 @@
 
 
 ## Lien vers la synthèse pour le travail : 
+Ce document a été réalisé avec Microsoft Visio .
+
 https://github.com/Insanytil/Synth-se-Dev2-projet-1/blob/main/Synth%C3%A8se_Dev_II_notion_projet.pdf
