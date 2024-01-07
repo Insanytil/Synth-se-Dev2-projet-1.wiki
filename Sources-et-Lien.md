@@ -4,7 +4,7 @@
 ## La synthèse a été réalisée à l'aide des différentes sources : 
 
 
-* ChatGPT 3.5 : le détail des inputs/outputs utiliser via L'IA chatGPT 3.5 sont présentes dans le document 
+* ChatGPT 3.5 : le détail des inputs/outputs utilisés via L'IA chatGPT 3.5 sont présentes dans le document 
 
 * 2TI - Dev II Notions de projet informatique V. Van den Schrieck 
 
